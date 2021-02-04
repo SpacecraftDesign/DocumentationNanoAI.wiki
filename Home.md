@@ -1,4 +1,7 @@
 Welcome to the DocumentationNanoAI wiki!
+[How to use GitHub wiki](https://docs.github.com/en/free-pro-team@latest/github/building-a-strong-community/adding-or-editing-wiki-pages#:~:text=On%20GitHub%2C%20navigate%20to%20the,and%20click%20a%20different%20format.)
+
+[Markdown Syntax](https://daringfireball.net/projects/markdown/syntax)
 
 
 # Meeting Schedule
